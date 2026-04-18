@@ -49,7 +49,7 @@ ________________________________________
 </resources>
 ________________________________________
  3. FONDO NINE-PATCH
-📌 Archivo obligatorio:
+ Archivo obligatorio:
 background.9.png
 ________________________________________
  4. DISEÑO PRINCIPAL
@@ -120,13 +120,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ________________________________________
- 7. SUBIR A GITHUB
-Usa GitHub
-git init
-git add .
-git commit -m "Proyecto Android multilenguaje"
-git branch -M main
-git remote add origin https://github.com/tu-usuario/TravelSafeApp.git
-git push -u origin main
+ 7. FINAL ARCHIBO SUBIDO EN GITHUB
+
 ________________________________________
 
